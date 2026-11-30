@@ -34,13 +34,11 @@ https://github.com/user-attachments/assets/172158d0-3a1f-4104-b723-2bf487173056
 
 [▶ **Take the full tour with Glitchy** on YouTube](https://www.youtube.com/watch?v=hiP7GBm7hJo)
 
-The clips below play silently on this page. Click one to watch it with sound.
-
 ## Roll it until it grooves
 
 Every roll of the dice is a new riff from the same chops. Every take is kept, so you can always go back.
 
-[![Rolling takes on the hi-hats](docs/media/takes-preview.gif)](https://lowdownsound.io/site/clips/takes.mp4)
+https://github.com/user-attachments/assets/a1c7d3cb-9207-41fd-a517-1d0be4855230
 
 ## Where the magic happens
 
@@ -48,7 +46,7 @@ Mods open as lanes under the pads. Effects are LUNA's own plugins.
 
 **EQ · Modulation · Effects · Synthesis · Automation · Melody · Arp · Stutter**
 
-[![Melody turns a vocal into a hook; the Arp plays a pluck](docs/media/mods-preview.gif)](https://lowdownsound.io/site/clips/mods.mp4)
+https://github.com/user-attachments/assets/e7e92d19-3262-4df5-ab22-f03d6b0b12d4
 
 ## Turn a chop into a synth
 
@@ -82,14 +80,14 @@ Build writes the next bars for you. Roll its takes, preview, and insert the one 
 
 **Swell · Fill · Chorus · Drop · Break · ½ Time · Intro · Outro**
 
-[![Build adds a Swell and a Drop](docs/media/build-preview.gif)](https://lowdownsound.io/site/clips/build.mp4)
+https://github.com/user-attachments/assets/b5a3740c-1591-4603-ad10-c6b1f947dc9b
 
 ## Your sounds, your song
 
 Point Chop Shop at any folder of samples. It sorts them into drums, bass, music and vocals, and makes a song from them.
 Your samples stay on your Mac.
 
-[![Find samples, then Make a song](docs/media/own-sounds-preview.gif)](https://lowdownsound.io/site/clips/own-sounds.mp4)
+https://github.com/user-attachments/assets/6c3782f3-380d-4f5c-bf61-7364ed3c4d2c
 
 > Bring your own samples. I'll pretend I made them. — Glitchy, the shop's robot
 
