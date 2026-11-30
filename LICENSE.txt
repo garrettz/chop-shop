@@ -1,0 +1,84 @@
+Chop Shop licence
+Copyright (c) 2026 LowdownSound
+
+Chop Shop has two parts, under two licences:
+
+  The code: MIT License (part 1).
+  The content: Chop Shop's sound licence (part 2). The content is the sounds, the example songs and seeds, the skills
+  and genre recipes, the tour (voice and pictures), the Guide's pictures, Glitchy and the other artwork, and the icon,
+  wherever they're stored, including inside app.js.
+
+Other people's work in this Add On keeps its own licence (part 3).
+
+
+1. The code: MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+"The Software" here means Chop Shop's code only, not the content.
+
+
+2. The content: Chop Shop's sound licence
+
+The content belongs to LowdownSound. All rights not given below are reserved.
+
+You may, royalty free and with no credit needed:
+  - use the sounds, songs and skills in music you make, in Chop Shop or anywhere else (your DAW, other instruments);
+  - release, sell, stream, broadcast and sync that music, and use it in videos, games and other projects.
+  The music you make is yours.
+
+You may not, without written permission from LowdownSound:
+  - share, sell or give away the sounds or songs on their own, in a sample pack, preset pack, sound library, kit or
+    instrument, changed or not, or in any form where someone else can take them back out;
+  - use the content to make a product that competes with Chop Shop, or to train an AI model;
+  - use Glitchy, the artwork or the LowdownSound name and logo as your own branding.
+
+Sounds licensed to LowdownSound by someone else (only in builds shared privately with friends) aren't covered: they
+can't be shared or used outside that build.
+
+The content comes as it is, with no warranty of any kind.
+
+
+3. Other people's work in this Add On
+
+Each keeps its own licence; the full texts are in this folder.
+
+  @uaudio/luna-builder-sdk (vendor/luna.global.js)
+    Copyright 2026 Universal Audio, Inc. Apache License 2.0.
+    vendor/LUNA-BUILDER-SDK-LICENSE.txt and vendor/LUNA-BUILDER-SDK-NOTICE.txt
+
+  Russo One font (fonts/RussoOne-Regular.ttf)
+    Copyright (c) 2011-2012 Jovanny Lemonad. SIL Open Font License 1.1.
+    fonts/RussoOne-OFL.txt
+
+  Oxygen font (fonts/Oxygen.otf, fonts/Oxygen-Bold.otf)
+    Copyright (c) 2011 vernon adams. SIL Open Font License 1.1.
+    fonts/Oxygen-OFL.txt
+
+  Starter sounds from public-domain recordings
+    Instruments from the Versilian Community Sample Library (VCSL) and Karoryfer Samples, and sounds shared on
+    Freesound, all public domain (CC0 1.0). Credited file by file in samples/CC0-SAMPLES-LICENSES.md and
+    samples/FREESOUND-CC0.md. The original recordings are free for anyone; part 2 covers Chop Shop's own cuts and
+    loops made from them.
+  The vocal ad-libs and chops were made for Chop Shop with ElevenLabs on a paid plan, which allows commercial use.
+  Every other sound was synthesized for Chop Shop.
+
+
+LUNA and Universal Audio are trademarks of Universal Audio, Inc. Chop Shop is an independent Add On for LUNA; it isn't
+made, sold or endorsed by Universal Audio.
