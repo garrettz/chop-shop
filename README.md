@@ -14,7 +14,7 @@
   <a href="#feedback">Feedback</a>
 </p>
 
-![Chop Shop](docs/media/crew.jpg)
+![Chop Shop: the app over the shop, with Glitchy in the doorway](docs/media/hero.jpg)
 
 A sampler and beat machine inside LUNA. It cuts samples into hits, plays them on pads, and writes every hit into your
 session as real tracks and clips.
