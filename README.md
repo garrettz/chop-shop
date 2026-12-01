@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/b5a3740c-1591-4603-ad10-c6b1f947dc9b
 Point Chop Shop at any folder of samples. It sorts them into drums, bass, music and vocals, and makes a song from them.
 Your samples stay on your Mac.
 
-https://github.com/user-attachments/assets/6c3782f3-380d-4f5c-bf61-7364ed3c4d2c
+https://github.com/user-attachments/assets/a2cb0c7c-9c40-4eeb-ad94-f4cfbcb9ea35
 
 > Bring your own samples. I'll pretend I made them. — Glitchy, the shop's robot
 
