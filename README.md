@@ -22,7 +22,7 @@ session as real tracks and clips.
 - **Version 0.4.49** · needs **LUNA 3.1.1 or later, on macOS**
 - **Bring your own samples**, or start from one of three example packs
 
-https://github.com/user-attachments/assets/172158d0-3a1f-4104-b723-2bf487173056
+https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
 
 ## From a folder of sounds to a song
 
@@ -88,10 +88,6 @@ Point Chop Shop at any folder of samples. It sorts them into drums, bass, music 
 Your samples stay on your Mac.
 
 https://github.com/user-attachments/assets/a2cb0c7c-9c40-4eeb-ad94-f4cfbcb9ea35
-
-Picks from a sample pack, made into a song: Generate, then the vocal track with a pitch bend, and its Mods.
-
-https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
 
 > Bring your own samples. I'll pretend I made them. — Glitchy, the shop's robot
 
