@@ -89,6 +89,10 @@ Your samples stay on your Mac.
 
 https://github.com/user-attachments/assets/a2cb0c7c-9c40-4eeb-ad94-f4cfbcb9ea35
 
+Picks from a sample pack, made into a song: Generate, then the vocal track with a pitch bend, and its Mods.
+
+https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
+
 > Bring your own samples. I'll pretend I made them. — Glitchy, the shop's robot
 
 ## Everything lands in your session
