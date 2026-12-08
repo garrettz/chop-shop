@@ -19,7 +19,7 @@
 A sampler and beat machine inside LUNA. It cuts samples into hits, plays them on pads, and writes every hit into your
 session as real tracks and clips.
 
-- **Version 0.4.49** · needs **LUNA 3.1.1 or later, on macOS**
+- **Version 0.4.119** · needs **LUNA 3.1.1 or later, on macOS**
 - **Bring your own samples**, or start from one of three example packs
 
 https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
@@ -37,6 +37,9 @@ https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
 ## Roll it until it grooves
 
 Every roll of the dice is a new riff from the same chops. Every take is kept, so you can always go back.
+
+On a melodic sample, Chop It takes the riff apart first. Each take sings a melody on its best tones in your song's key,
+quotes the riff's own figure, and turns its little licks, slides and grit into decoration.
 
 https://github.com/user-attachments/assets/a1c7d3cb-9207-41fd-a517-1d0be4855230
 
@@ -78,7 +81,14 @@ Any hit can split into fast rolls, stutter into the reverb, bend, or get its own
 
 Build writes the next bars for you. Roll its takes, preview, and insert the one you like.
 
-**Swell · Fill · Chorus · Drop · Break · ½ Time · Intro · Outro**
+- **A chorus with a real hook:** a new line from your own sound, higher and catchier than the verse. When it comes
+  back it's doubled with a harmony, and the last one can go up a key.
+- **It asks for what's missing:** "this chorus wants a warm bass". Find one, hear it in the chorus, and it plays its part.
+- **Takes that build differently:** a Swell can climb Classic, Chopped, Drama or Rush. Its drums thin out at the
+  end and the chords hold the V, so the drop lands.
+- **In your genre's language:** fills, rolls and drops the way your genre's records do them, on your song's chords.
+
+**Swell · Fill · Chorus · Drop · Break · ½ Time · Bridge · Detour · Turn · Intro · Outro**
 
 https://github.com/user-attachments/assets/b5a3740c-1591-4603-ad10-c6b1f947dc9b
 
@@ -102,7 +112,7 @@ Real LUNA tracks and clips, played through LUNA's mixer.
 
 ## Install
 
-1. **Get it.** Download `ChopShop-0.4.49.lunaaddon.zip` from the
+1. **Get it.** Download `ChopShop-0.4.119.lunaaddon.zip` from the
    [latest release](https://github.com/garrettz/chop-shop/releases/latest) and unzip it.
 2. **Install it.** Save and close any open session, then double-click `Chop Shop.lunaaddon`.
    If your LUNA doesn't take the file, copy this repo's [`Chop Shop/`](Chop%20Shop) folder into
@@ -110,7 +120,7 @@ Real LUNA tracks and clips, played through LUNA's mixer.
 3. **Open it.** Open a session, then **Add Ons → Chop Shop**. Allow its servers when LUNA asks.
 4. **Take the tour.** Glitchy shows you round in a few minutes. The tour doesn't touch your session.
 
-**Updating:** install the new one the same way, then close the Chop Shop window and open it again.
+**Updating:** install the new one the same way, then close the Chop Shop window and open it again. From 0.4.119 on, Chop Shop tells you each time it opens when a newer version is out, with an **Update** key and the steps.
 [INSTALL.txt](INSTALL.txt) has the full notes.
 
 **You need** LUNA 3.1.1 or later on macOS, and the internet the first time you use a pack or take the tour. AI keys
@@ -146,8 +156,8 @@ credits are inside the Add On.
 
 ## Feedback
 
-Click **Feedback** in Chop Shop's header: it copies Chop Shop's log and opens the
-[feedback form](https://lowdownsound.io/issue?addon=chop-shop) with your version filled in. You can also
+Click **Feedback** in Chop Shop's header: it opens the
+[feedback form](https://lowdownsound.io/issue?addon=chop-shop) with your version and Chop Shop's log already in it. You can also
 [open an issue](https://github.com/garrettz/chop-shop/issues) or ask in
 [Discussions](https://github.com/garrettz/chop-shop/discussions).
 
