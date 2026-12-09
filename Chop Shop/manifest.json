@@ -5,7 +5,7 @@
     {
       "id": "com.chopshop.chopshop",
       "title": "Chop Shop",
-      "version": "0.4.120",
+      "version": "0.4.125",
       "sdk_version": "3.1.2.63",
       "min_luna_version": "3.1.1",
       "engines": [
@@ -24,6 +24,7 @@
       ],
       "network": [
         "lowdownsound.io",
+        "audiopluginanalytics.com",
         "chop-shop-packs.netlify.app",
         "api.anthropic.com",
         "api.elevenlabs.io",
