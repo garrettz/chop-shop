@@ -19,7 +19,7 @@
 A sampler and beat machine inside LUNA. It cuts samples into hits, plays them on pads, and writes every hit into your
 session as real tracks and clips.
 
-- **Version 0.4.127** · needs **LUNA 3.1.1 or later, on macOS**
+- **Version 0.4.128** · needs **LUNA 3.1.1 or later, on macOS**
 - **Bring your own samples**, or start from one of three example packs
 
 https://github.com/user-attachments/assets/90dbe771-94e4-4deb-966c-cce887b5443b
@@ -112,7 +112,7 @@ Real LUNA tracks and clips, played through LUNA's mixer.
 
 ## Install
 
-1. **Get it.** Download `ChopShop-0.4.127.lunaaddon.zip` from the
+1. **Get it.** Download `ChopShop-0.4.128.lunaaddon.zip` from the
    [latest release](https://github.com/garrettz/chop-shop/releases/latest) and unzip it.
 2. **Install it.** Save and close any open session, then double-click `Chop Shop.lunaaddon`.
    If your LUNA doesn't take the file, copy this repo's [`Chop Shop/`](Chop%20Shop) folder into
